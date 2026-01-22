@@ -45,7 +45,7 @@ include __DIR__ . '/header.php';
         <input class="form-control" type="text" name="title" placeholder="タスク内容" required>
       </div>
 
-      <div class="col-2">
+      <div class="col-3">
         <input class="form-control" type="date" name="due_date">
       </div>
 
