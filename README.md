@@ -4,4 +4,4 @@
 cd todo-app
  docker compose up
 
- ブラウザでhttp://10.96.22.138:8080/login.phpでログイン可能
+  ブラウザでhttp://10.96.22.138:8080/login.php  でログイン可能
